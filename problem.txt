@@ -1,0 +1,8 @@
+how many rows and column
+what type of data type store in which column
+missing data
+
+info()
+method
+non null counts
+memory usage of the data frame

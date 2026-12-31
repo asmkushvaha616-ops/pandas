@@ -1,0 +1,6 @@
+print("After filling missing values with a same value:")
+# df["Age"]=df["Age"].fillna(0, inplace=True)
+# df["Name"]=df["Name"].fillna("Unknown", inplace=True)
+# df["City"]=df["City"].fillna("Unknown", inplace=True)
+# df["salary"]=df["salary"].fillna(0, inplace=True)
+# print(df)
